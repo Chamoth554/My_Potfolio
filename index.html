@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chamoth Anuruddha - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Chamoth</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-image-wrapper">
+                <div class="hero-image-container">
+                    <div class="hero-image-bg"></div>
+                    <img src="https://scontent.fcmb11-1.fna.fbcdn.net/v/t39.30808-6/450897334_1925562864574381_1780985213872957923_n.jpg?stp=c0.56.966.966a_dst-jpg_s565x565_tt6&_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEaGRXx-ZdmtLQvYkSaJ_3rpvbKwARbvY2m9srABFu9jYYEUP-QhVdNtifAChPdyAp3uG7RyxfFaLCxqBHlqzpz&_nc_ohc=kg2HbgIcj8wQ7kNvwHa9UMx&_nc_oc=Admt0ngPNPmIErXNuT9OOqsK_X0gOCTNt-SItTjOUYaDFM8TwY0LfTiZsYz3Qzd0cLE&_nc_zt=23&_nc_ht=scontent.fcmb11-1.fna&_nc_gid=BNG-On738WTVg-kJVhS1tw&oh=00_AfePffZnz0iKH4LVuLmkL1JhV5Ux8TwdEqJhMWH3SE0fLg&oe=69060EC7"
+                        alt="Chamoth Anuruddha" class="hero-image">
+                </div>
+            </div>
+            <div class="hero-content">
+                <p class="subtitle">Hello, I'm</p>
+                <h1>Chamoth Anuruddha</h1>
+                <p class="role">Software Developer & Full Stack Engineer</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title fade-in">Technical Skills</h2>
+            <p class="section-subtitle fade-in">Technologies I work with</p>
+
+            <div class="skills-grid">
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                    <div class="skill-name">Java</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                        alt="JavaScript">
+                    <div class="skill-name">JavaScript</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                    <div class="skill-name">React</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+                        alt="Next.js">
+                    <div class="skill-name">Next.js</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+                        alt="TypeScript">
+                    <div class="skill-name">TypeScript</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+                        alt="Docker">
+                    <div class="skill-name">Docker</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+                        alt="PostgreSQL">
+                    <div class="skill-name">PostgreSQL</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                        alt="Bootstrap">
+                    <div class="skill-name">Bootstrap</div>
+                </div>
+                <div class="skill-card fade-in">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                    <div class="skill-name">Git</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title fade-in">Featured Projects</h2>
+            <p class="section-subtitle fade-in">Showcasing my recent work</p>
+
+            <!-- Toggle Buttons -->
+            <div class="project-toggle">
+                <button class="toggle-btn active" data-filter="ongoing">Ongoing Projects</button>
+                <button class="toggle-btn" data-filter="finished">Finished Projects</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card fade-in" data-category="finished">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=500&fit=crop"
+                        alt="Hospital Management System" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Hospital Management System</h3>
+                        <p class="project-description">Complete healthcare management solution with patient records,
+                            appointment scheduling, and billing integration. Built with modern web technologies for
+                            seamless user experience.</p>
+                        <div class="project-tags">
+                            <span class="tag">php</span>
+                            <span class="tag">mySql</span>
+
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in" data-category="finished">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop"
+                        alt="Electricity Billing System" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Electricity Billing System</h3>
+                        <p class="project-description">Automated billing solution for electricity providers with
+                            real-time meter reading, invoice generation, and payment processing capabilities.</p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+
+
+                <!-- Project 4 -->
+                <div class="project-card fade-in" data-category="finished">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=500&fit=crop"
+                        alt="Pharmacy Management" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Pharmacy Management System</h3>
+                        <p class="project-description">Advanced inventory and prescription management system for
+                            pharmacies with stock alerts, expiry tracking, and sales analytics dashboard.</p>
+                        <div class="project-tags">
+                            <span class="tag">php</span>
+
+                            <span class="tag">MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card fade-in" data-category="finished">
+                    <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop"
+                        alt="Bus Booking System" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Bus Booking System</h3>
+                        <p class="project-description">Online bus ticket reservation platform with real-time seat
+                            availability, route management, and secure payment gateway integration.</p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card fade-in" data-category="finished">
+                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&h=500&fit=crop"
+                        alt="School Management" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">School Management System</h3>
+                        <p class="project-description">Complete ERP solution for educational institutions managing
+                            students, teachers, classes, attendance, grades, and parent communication.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Ongoing Projects Section -->
+                <!-- Korean App -->
+                <div class="project-card fade-in" data-category="ongoing" data-project="korean-app">
+                    <img src="img/p.png" alt="Korean App" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Korean Language Learning App</h3>
+                        <p class="project-description">Interactive mobile application designed to help users learn
+                            Korean efficiently. Features include vocabulary exercises, quizzes, pronunciation practice,
+                            and progress tracking.</p>
+                        <div class="project-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- Korean App -->
+                            <a href="korean-app.html" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Digital Logbook System -->
+                 <div class="project-card fade-in" data-category="ongoing">
+                    <img src="img/1.png"
+                        alt="Digital Logbook System" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Digital Logbook System</h3>
+                        <p class="project-description">Comprehensive internship and training tracking platform with
+                            progress monitoring, task management, and performance analytics for students and
+                            supervisors.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">tailwind</span>
+                            <span class="tag">next.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="dbook.html" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Modern Music Player -->
+                <div class="project-card fade-in" data-category="ongoing" data-project="music-player">
+                    <img src="img/mp2.png" alt="Modern Music Player" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Modern Music Player</h3>
+                        <p class="project-description">A sleek and responsive music player web app with playlist
+                            management, audio visualizations, and support for multiple audio formats. Built with modern
+                            web technologies for smooth performance.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- Modern Music Player -->
+                            <a href="music-player.html" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- POS System -->
+                <div class="project-card fade-in" data-category="ongoing" data-project="pos-system">
+                    <img src="img/pos.png" alt="POS System" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">POS System</h3>
+                        <p class="project-description">A modern point-of-sale system for small businesses featuring
+                            inventory management, billing, customer management, and reporting dashboard with dark/light
+                            mode support.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- POS System -->
+                            <a href="pos-system.html" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Super Admin Dashboard -->
+                <div class="project-card fade-in" data-category="ongoing" data-project="super-admin-dashboard">
+                    <img src="img/sa.png" alt="Super Admin Dashboard" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Super Admin Dashboard</h3>
+                        <p class="project-description">An advanced dashboard for system administrators to manage users,
+                            roles, and system-wide settings. Includes analytics charts, real-time activity logs, and
+                            responsive design for desktop and mobile.</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- Super Admin Dashboard -->
+                            <a href="super-admin-dashboard.html" class="project-link">View Details →</a>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Let's Connect</h2>
+            <p class="section-subtitle fade-in">Get in touch for opportunities or just to say hi!</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <a href="mailto:chamothpersonal@gmail.com" class="contact-item fade-in">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-label">Email</div>
+                    </a>
+                    <a href="https://github.com/chamoth554" class="contact-item fade-in" target="_blank">
+                        <div class="contact-icon">💻</div>
+                        <div class="contact-label">GitHub</div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/chamoth-anuruddha-7b6aba319" class="contact-item fade-in"
+                        target="_blank">
+                        <div class="contact-icon">💼</div>
+                        <div class="contact-label">LinkedIn</div>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Chamoth Anuruddha. Crafted with passion and code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
